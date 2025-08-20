@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizyab Ahmad | Mern Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(-45deg, #ff6ec7, #845ec2, #00c9a7, #f9f871);
+        background-size: 400% 400%;
+        animation: gradientBG 12s ease infinite;
+        color: white;
+    }
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+    nav {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        z-index: 10;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+        position: relative;
+    }
+    nav a::after {
+        content: "";
+        position: absolute;
+        width: 0%;
+        height: 2px;
+        left: 0;
+        bottom: -5px;
+        background: white;
+        transition: width 0.3s ease;
+    }
+    nav a:hover::after { width: 100%; }
+    header {
+        text-align: center;
+        padding: 80px 20px 60px;
+    }
+    header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+    header h2 {
+        font-weight: 300;
+        font-size: 1.5rem;
+        margin-top: 10px;
+    }
+    section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 50px 20px;
+    }
+    .glass {
+        background: rgba(255,255,255,0.08);
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 30px;
+    }
+    .project-card {
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+    .project-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+    }
+    .project-card:hover {
+        transform: translateY(-8px) scale(1.03);
+    }
+    .project-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+        display: flex;
+        align-items: flex-end;
+        padding: 15px;
+        color: white;
+        font-weight: 500;
+        font-size: 1.1rem;
+    }
+    form {
+        display: grid;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    input, textarea {
+        padding: 12px;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        font-size: 1rem;
+    }
+    button {
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(90deg, #ff6ec7, #845ec2);
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(10px);
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Faizyab Ahmad</h1>
+    <h2>Mern Stack Developer</h2>
+</header>
+
+<section id="about">
+    <div class="glass">
+        <h2>About Me</h2>
+        <p>I create stunning, high-performance full stack and mern stack websites with sleek UI and flawless UX. Passionate about code, design, and turning visions into reality.</p>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="glass">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="./image.png" alt="Project 1">
+                <div class="project-overlay">Portfolio Website</div>
+            </div>
+            <div class="project-card">
+                <img src="./khaadi.webp" alt="Project 2">
+                <div class="project-overlay">E-commerce Store</div>
+            </div>
+            <div class="project-card">
+                <img src="./OIP.jpeg" alt="Project 3">
+                <div class="project-overlay">Farmer Mandi Web App</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="glass">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Sameed Saeed. All Rights Reserved.</p>
+</footer>
+
+<script>
+    document.querySelector('form').addEventListener('submit', e => {
+        e.preventDefault();
+        alert('Message sent successfully!');
+    });
+</script>
+
+</body>
+</html>
